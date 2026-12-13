@@ -1,0 +1,22 @@
+#works-container {
+    display: flex;
+    gap: 25px;
+    margin: 50px 0px;
+}
+
+.work-contents{
+    padding: 2vw;
+    color: var(--text-color);
+    background: var(--secondary-color);
+    font-size: clamp(0.75rem, 1vw, 1rem);
+}
+
+.work-contents p {
+    padding: 2vw 0;
+}
+
+.work-card img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}

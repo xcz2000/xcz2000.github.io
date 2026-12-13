@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/project.css">
+</head>
+<body>
+    <header id="main-header">
+        <div id="header-container">
+            <div id="icon">
+                <a href="../index.html"><b class="hover-text">directorbeaver</b></a>
+            </div>
+            <div>
+                <ul class="links">
+                    <li><a href="#skills" id="skills-link" class="hover-text">Skills</a></li>
+                    <li><a href="../projects.html" class="hover-text">Works</a></li>
+                    <li><a href="#contact" id="contact-link" class="hover-text">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <main id="main-section">
+        <div id="main-container">
+            <h1>Platformer</h1><br>
+            <h2>Game link</h2>
+            <p><a target="_blank" href="https://www.roblox.com/games/18588165728/Content-Deleted">https://www.roblox.com/games/18588165728/Content-Deleted</a></p><br>
+            <h2>Gameplay footage</h2>
+            <video controls src="../assets/videos/platformer-gameplay.mp4"></video>
+            <iframe width="420" height="315"
+                src="https://www.youtube.com/embed/Fgl3pFAal14">
+            </iframe>
+            <h2>Stats</h2>
+            <image src="../assets/images/visits.png"></image><br>
+            <image src="../assets/images/stats.png"></image><br>
+            <image src="../assets/images/stats2.png"></image><br>
+        </div>
+    </main>
+    <footer id="main-footer">
+        <div id="footer-container">
+            <ul class="links">
+                <a target="_blank" href="https://github.com/xcz2000">
+                    <img class="icon" src="../assets/icons/github.png">
+                </a>
+            </ul>
+        </div>
+    </footer>
+    <dialog id="skills-dialog" class="dialog">
+        <div class="card">
+            <button id="close-skills" class="close-button">&times;</button>
+
+            <h2>My Skills</h2>
+
+            <div class="card-list">
+                <p>Luau</p>
+                <p>NPC AI</p>
+                <p>Weapon Frameworks</p>
+                <p>DataStore / ProfileStore</p>
+                <p>Inventory Systems</p>
+                <p>UI Programming</p>
+            </div>
+        </div>
+    </dialog>
+    <dialog id="contact-dialog" class="dialog">
+        <div class="card">
+            <button id="close-contact" class="close-button">&times;</button>
+
+            <h2>Contact me on Discord</h2>
+
+            <p class="card-object">@directorbeaver</p>
+        </div>
+    </dialog>
+    <script src="../js/index.js"></script>
+</body>
+</html>

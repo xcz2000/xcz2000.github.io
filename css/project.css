@@ -1,0 +1,15 @@
+video {
+    max-width: clamp(0px, 1000px, 90dvw);
+    padding: 2dvw 0;
+}
+
+iframe {
+    max-width: clamp(0px, 1000px, 90dvw);
+    padding: 2dvw 0;
+    border: none;
+}
+
+img {
+    max-width: clamp(0px, 1000px, 90dvw);
+    padding: 2dvw 0;
+}
